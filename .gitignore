@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Тестирование
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Словари SecLists — тяжёлые, не тащим в репозиторий
+wordlists/*.txt
+wordlists/*.gz
+
+# Результаты сканов — это output, не код
+subdomains.json
+httpx_results.json
+*.log
+
+# IDE
+.vscode/
+.idea/
